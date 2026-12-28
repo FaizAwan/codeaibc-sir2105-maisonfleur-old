@@ -1,0 +1,32 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MaisonFleur — Paris florist &amp; delivery | Paris</title>
+<meta name="description" content="Fresh bouquets delivered across Paris">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><div class="logo">MaisonFleur<span></span></div>
+<button id="cartBtn">Cart (0)</button></header>
+<main><section class="hero"><div class="badge">Paris · Europe</div>
+<h1>Fresh bouquets delivered across Paris</h1><p>MaisonFleur — Paris florist &amp; delivery. Prices in euro (€). Order on WhatsApp, we reply within one working day.</p></section>
+<section class="slider" id="slider" aria-label="Featured slider"><div id="slides"></div>
+<button class="arrow" id="prev" aria-label="Previous">‹</button><button class="arrow" id="next" aria-label="Next">›</button>
+<div id="dots"></div></section>
+<div class="toolbar"><label>Price range <input id="priceRange" type="range" min="0" max="249" value="249" step="1"></label><span id="priceLabel"></span></div>
+<div class="toolbar"><input id="search" type="search" placeholder="Search…" aria-label="Search">
+<select id="sort" aria-label="Sort"><option value="featured">Featured</option><option value="low">Price: low to high</option>
+<option value="high">Price: high to low</option><option value="name">Name A–Z</option></select></div>
+<div class="toolbar" id="cats"></div><p id="count"></p>
+<section class="grid" id="grid"></section>
+<section class="testis"><h2>What customers say</h2>
+<p class="testi on">“Beautiful quality and fast, friendly service.” — Anna, Paris</p>
+<p class="testi">“Ordered on WhatsApp, everything arrived exactly as described.” — Jonas, Berlin</p>
+<p class="testi">“My favourite local find this year. Highly recommended.” — Sofia, Milan</p></section>
+<section class="admin"><h2>Admin — add item</h2><p>Saved in this browser only (localStorage). Real shared admin needs a backend.</p>
+<form id="adminForm"><input id="aName" placeholder="Item name" required><input id="aCat" placeholder="Category">
+<input id="aPrice" type="number" min="0" step="0.01" placeholder="Price €"><input id="aDesc" placeholder="Short description">
+<button type="submit">Add item</button></form></section></main>
+<aside id="drawer"><h2>Your cart</h2><div id="cartItems"></div>
+<p id="cartTotal"></p><button id="checkout">Order on WhatsApp</button></aside>
+<div id="qv"><div id="qvCard"><button id="qvClose" aria-label="Close">×</button><div id="qvBody"></div></div></div>
+<footer><strong>MaisonFleur</strong> · Paris · WhatsApp: +92 301 2481127 ·
+Email: <a href="mailto:aibcsuleman2105@gmail.com">aibcsuleman2105@gmail.com</a><br>Demo storefront — orders are confirmed on WhatsApp before payment.</footer>
+<script src="data.js"></script><script src="app.js"></script></body></html>
